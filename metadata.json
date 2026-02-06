@@ -1,0 +1,6 @@
+
+{
+  "name": "Book Pallet - Generative Discovery",
+  "description": "A dynamic book landing page that uses Gemini AI to generate custom themes, copy, and book collections based on user navigation.",
+  "requestFramePermissions": []
+}
